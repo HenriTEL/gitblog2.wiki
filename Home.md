@@ -1,2 +1,3 @@
 GitBlog2 is an open-source blog generator.
 It takes a Git repository with Markdown and multimedia files in it and produces static content out of it.
+On this wiki you will find guides on how to use GitBlog2, as well as how to customize it. If you think something is missing, please create an issue, or a better yet, [clone this wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#adding-or-editing-wiki-pages-locally) and make a PR.
